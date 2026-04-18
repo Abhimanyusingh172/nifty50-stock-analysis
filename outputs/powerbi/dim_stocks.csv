@@ -1,0 +1,51 @@
+Stock,Ticker,Sector
+Adani Enterprises,ADANIENT.NS,Conglomerate
+Adani Ports,ADANIPORTS.NS,Infrastructure
+Apollo Hospitals,APOLLOHOSP.NS,Healthcare
+Asian Paints,ASIANPAINT.NS,Paints
+Axis Bank,AXISBANK.NS,Banking
+Bajaj Auto,BAJAJ-AUTO.NS,Auto
+Bajaj Finance,BAJFINANCE.NS,NBFC
+Bajaj Finserv,BAJAJFINSV.NS,NBFC
+BPCL,BPCL.NS,Energy
+Bharti Airtel,BHARTIARTL.NS,Telecom
+Britannia,BRITANNIA.NS,FMCG
+Cipla,CIPLA.NS,Pharma
+Coal India,COALINDIA.NS,Energy
+Divi's Lab,DIVISLAB.NS,Pharma
+Dr Reddy's,DRREDDY.NS,Pharma
+Eicher Motors,EICHERMOT.NS,Auto
+Grasim,GRASIM.NS,Cement
+HCL Tech,HCLTECH.NS,IT
+HDFC Bank,HDFCBANK.NS,Banking
+HDFC Life,HDFCLIFE.NS,Insurance
+Hero MotoCorp,HEROMOTOCO.NS,Auto
+Hindalco,HINDALCO.NS,Metals
+HUL,HINDUNILVR.NS,FMCG
+ICICI Bank,ICICIBANK.NS,Banking
+IndusInd Bank,INDUSINDBK.NS,Banking
+Infosys,INFY.NS,IT
+ITC,ITC.NS,FMCG
+JSW Steel,JSWSTEEL.NS,Metals
+Kotak Mahindra Bank,KOTAKBANK.NS,Banking
+LT,LT.NS,Infrastructure
+M&M,M&M.NS,Auto
+Maruti Suzuki,MARUTI.NS,Auto
+NTPC,NTPC.NS,Utilities
+Nestle India,NESTLEIND.NS,FMCG
+ONGC,ONGC.NS,Energy
+Power Grid,POWERGRID.NS,Utilities
+Reliance,RELIANCE.NS,Energy
+SBI,SBIN.NS,Banking
+SBI Life,SBILIFE.NS,Insurance
+Shriram Finance,SHRIRAMFIN.NS,NBFC
+Sun Pharma,SUNPHARMA.NS,Pharma
+TCS,TCS.NS,IT
+Tata Consumer,TATACONSUM.NS,FMCG
+Tata Motors,TATAMOTORS.NS,Auto
+Tata Steel,TATASTEEL.NS,Metals
+Tech Mahindra,TECHM.NS,IT
+Titan,TITAN.NS,Consumer
+UltraTech Cement,ULTRACEMCO.NS,Cement
+UPL,UPL.NS,Chemicals
+Wipro,WIPRO.NS,IT
